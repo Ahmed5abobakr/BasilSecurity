@@ -1,0 +1,40 @@
+{
+  "files": {
+    "main.css": "/BasilSecurity/static/css/main.17f68ce8.css",
+    "main.js": "/BasilSecurity/static/js/main.3d2c6063.js",
+    "static/media/video6.mp4": "/BasilSecurity/static/media/video6.9909c1414956e46dc869.mp4",
+    "static/media/Smart-Home.jpg": "/BasilSecurity/static/media/Smart-Home.0f9905ef9ed93acf59ff.jpg",
+    "static/media/fire-alarm.webp": "/BasilSecurity/static/media/fire-alarm.ff5706d38823bed1f003.webp",
+    "static/media/fire8.webp": "/BasilSecurity/static/media/fire8.ff5706d38823bed1f003.webp",
+    "static/media/article.jpg": "/BasilSecurity/static/media/article.26416731fa7adc7377a7.jpg",
+    "static/media/fire-alarm.jpg": "/BasilSecurity/static/media/fire-alarm.9ea2d26ff0e37a745cd5.jpg",
+    "static/media/smart-home-1-1.webp": "/BasilSecurity/static/media/smart-home-1-1.33c20cd2ee1e1ff16e07.webp",
+    "static/media/It-Solutions.jpg": "/BasilSecurity/static/media/It-Solutions.0d50c4fd311b849dcc91.jpg",
+    "static/media/cctv-left.webp": "/BasilSecurity/static/media/cctv-left.a44536410922006fb307.webp",
+    "static/media/cyber-security-1.webp": "/BasilSecurity/static/media/cyber-security-1.c6a333d16efabd76c002.webp",
+    "static/media/basilsecurity-logo_transparent-s.png": "/BasilSecurity/static/media/basilsecurity-logo_transparent-s.a5160b78a6f526ad0728.png",
+    "static/media/cyber-security (1).webp": "/BasilSecurity/static/media/cyber-security (1).5961100b409c4c32be74.webp",
+    "static/media/It-Solutions-1.jpg": "/BasilSecurity/static/media/It-Solutions-1.904dd0230b5c87a000c5.jpg",
+    "static/media/Door_Access_Control.webp": "/BasilSecurity/static/media/Door_Access_Control.e9ef21b2e38431ddc568.webp",
+    "static/media/cctv-system.webp": "/BasilSecurity/static/media/cctv-system.6abccb684f361217d687.webp",
+    "static/media/smart-home-3 copy.webp": "/BasilSecurity/static/media/smart-home-3 copy.1014765b48ba2d3af11c.webp",
+    "static/media/smart-home-3.webp": "/BasilSecurity/static/media/smart-home-3.1014765b48ba2d3af11c.webp",
+    "static/media/access-control-2.webp": "/BasilSecurity/static/media/access-control-2.617612e2483123434a48.webp",
+    "static/media/cyperSecurity.webp": "/BasilSecurity/static/media/cyperSecurity.36679955f02478ce1a6d.webp",
+    "static/media/cctv.webp": "/BasilSecurity/static/media/cctv.8c0815d3a285adc507ba.webp",
+    "static/media/fire.webp": "/BasilSecurity/static/media/fire.b2c06c7ae50a0432b05c.webp",
+    "static/media/smartHome.webp": "/BasilSecurity/static/media/smartHome.616a0730495bd3dfe387.webp",
+    "static/media/accessControl.webp": "/BasilSecurity/static/media/accessControl.0470d4e3346b816eb663.webp",
+    "static/media/netWork.webp": "/BasilSecurity/static/media/netWork.3dc2cde542603c761829.webp",
+    "static/media/webApp.webp": "/BasilSecurity/static/media/webApp.3dc2cde542603c761829.webp",
+    "static/media/downCard2.webp": "/BasilSecurity/static/media/downCard2.981fedb739b3a6dade57.webp",
+    "static/media/downCard1.webp": "/BasilSecurity/static/media/downCard1.1375caba0f209399374b.webp",
+    "index.html": "/BasilSecurity/index.html",
+    "main.17f68ce8.css.map": "/BasilSecurity/static/css/main.17f68ce8.css.map",
+    "main.3d2c6063.js.map": "/BasilSecurity/static/js/main.3d2c6063.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.17f68ce8.css",
+    "static/js/main.3d2c6063.js"
+  ]
+}
