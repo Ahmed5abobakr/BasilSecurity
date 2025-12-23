@@ -1,0 +1,36 @@
+
+/* Basic layout and simple styles */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f7f8fb; color: #111; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+
+.navbar { background: #0b2545; color: #fff; padding: 10px 0; }
+.navbar .container { display:flex; align-items:center; justify-content:space-between; }
+.brand { font-weight:700; font-size:1.2rem; }
+.nav-links { list-style:none; display:flex; gap:16px; margin:0; padding:0; }
+.nav-links a { color: #dbe9ff; text-decoration:none; }
+.nav-links a.active { color: #fff; border-bottom:2px solid #fff; }
+
+
+.site-header { background: linear-gradient(90deg,#0b2545,#16396b); color:#fff; padding:40px 0; }
+.site-header h1 { margin:0; }
+.site-header p { margin:6px 0 0; }
+
+
+.main-content { padding: 30px 0; min-height:60vh; }
+.page h2 { margin-top:0; }
+
+
+.site-footer { background:#0b2545; color:#fff; padding:20px 0; text-align:center; }
+
+
+/* Low-voltage nav */
+.lv-nav { display:flex; gap:12px; margin:16px 0 24px; flex-wrap:wrap; }
+.lv-nav a { text-decoration:none; padding:8px 12px; background:#eef4ff; border-radius:6px; color:#0b2545; }
+
+
+/* simple form */
+.contact-form { display:flex; flex-direction:column; gap:12px; max-width:480px; }
+.contact-form input, .contact-form textarea { width:100%; padding:8px; border-radius:6px; border:1px solid #ccc; }
+.contact-form button { padding:10px 14px; border:none; border-radius:6px; background:#0b2545; color:#fff; cursor:pointer; }

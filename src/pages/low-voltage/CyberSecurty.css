@@ -1,0 +1,91 @@
+/* 🔥 Parallax Header */
+.fire-hero4 {
+  height: 160px; /* شريط رفيع */
+  background-image: url("./cyber-security (1).webp");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* السر */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.fire-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.fire-title {
+  position: relative;
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* 🔽 Content */
+.fire-content {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.fire-text {
+  flex: 1;
+}
+
+.fire-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.fire-text p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.fire-image {
+  flex: 1;
+}
+
+.fire-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Button */
+.btn.primary {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #1391f3;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.btn.primary:hover {
+  background: #0960a3ff;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .fire-content {
+    flex-direction: column;
+  }
+
+  .fire-title {
+    font-size: 2.2rem;
+  }
+}
